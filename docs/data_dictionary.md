@@ -19,4 +19,4 @@ The CSV files represent synthetic SAP-style accounts payable and purchasing data
 
 ## Notes
 
-The generated data includes a few deliberate exceptions for practicing duplicate checks and three-way matching. It is fictional and must not be interpreted as actual company or SAP data. The workbook's own tables may include additional exception records and reporting assumptions.
+The generated data includes a few deliberate exceptions for practicing duplicate checks and three-way matching. It consists of fictional records for simulation. The workbook's own tables may include additional exception records and reporting assumptions.

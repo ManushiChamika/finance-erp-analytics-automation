@@ -1,12 +1,12 @@
-﻿# Finance ERP Analytics and Automation
+# Finance ERP Analytics and Automation
 
-This project simulates finance operations based on SAP ERP Financial Accounting and Procure-to-Pay (P2P) concepts. Synthetic supplier, purchase order, goods receipt, invoice, and payment data flow through Excel VBA controls into financial analytics, exception reports, and SLA/KPI results. It uses no live SAP connection.
+This project simulates finance operations based on SAP ERP Financial Accounting and Procure-to-Pay (P2P) concepts. Synthetic supplier, purchase order, goods receipt, invoice, and payment data flow through Excel VBA controls into financial analytics, exception reports, and SLA/KPI results.
 
 ## SAP and VBA in this project
 
 **SAP** is enterprise resource planning (ERP) software used to connect business processes and records. In finance, SAP can manage supplier master data, purchase orders, goods receipts, invoices, and payments. This project uses SAP-inspired data structures and P2P controls to simulate that workflow with sample files.
 
-**VBA** (Visual Basic for Applications) is the programming language built into Microsoft Excel. The workbook macros verify source tables, validate invoice references, detect duplicates, perform three-way matching, prepare exception reports, calculate finance metrics, and generate KPI summaries. VBA automates the Excel simulation; it does not operate SAP.
+**VBA** (Visual Basic for Applications) is the programming language built into Microsoft Excel. The workbook macros verify source tables, validate invoice references, detect duplicates, perform three-way matching, prepare exception reports, calculate finance metrics, and generate KPI summaries. VBA automates the Excel simulation workflow.
 
 ## Quick tutorial
 
@@ -16,7 +16,7 @@ This project simulates finance operations based on SAP ERP Financial Accounting 
 4. Run `RunFullAutomation` to perform the checks and refresh the reports.
 5. Review the `Validation Results`, `Duplicate Results`, `Matching Results`, `Exceptions`, `Finance Analytics`, and `KPI Summary` sheets.
 
-The separate Python generator can create a small fictional CSV dataset: `python src/ingestion/generate_data.py --output-dir data/generated`. It refuses to overwrite existing files unless `--force` is supplied.
+Generate a small fictional CSV dataset with `python src/ingestion/generate_data.py --output-dir data/generated`. Include `--force` when you want to replace existing output files.
 
 ## Verified project results
 
@@ -58,7 +58,7 @@ Detailed figures are in [validation results](tests/validation_results.md).
 
 ## Power BI dashboard design
 
-The supplied image is the Power BI dashboard design preview, showing summary finance KPIs, payment status, SLA compliance, control status, and invoice exceptions. Power BI report development is in progress; a native `.pbix` file is not included yet.
+The supplied image is the Power BI dashboard design preview, showing summary finance KPIs, payment status, SLA compliance, control status, and invoice exceptions.
 
 ![Finance Operations and ERP Analytics Power BI dashboard preview](reports/screenshots/finance_dashboard_preview.png)
 
@@ -93,7 +93,7 @@ The supplied image is the Power BI dashboard design preview, showing summary fin
 
 ## Data privacy and project scope
 
-The project uses synthetic financial datasets. It contains no confidential banking, customer, or organizational data. SAP Financial Accounting and P2P processes are simulated through Excel VBA and analytical workflows; the project does not connect to or execute transactions in a live SAP system.
+The project uses fully synthetic financial datasets with fictional transaction and supplier details. SAP Financial Accounting and P2P concepts are represented through Excel VBA controls and analytical workflows.
 
 ## Repository structure
 

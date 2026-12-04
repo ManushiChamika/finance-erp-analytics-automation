@@ -1,6 +1,6 @@
 ﻿# ERP Workflow Simulation
 
-This project models an accounts payable workflow commonly supported by an ERP such as SAP. The data is synthetic and exchanged as Excel tables and CSV files; the project does not connect to SAP or execute SAP transactions.
+This project models an accounts payable workflow commonly supported by an ERP such as SAP. The workflow uses synthetic data exchanged as Excel tables and CSV files.
 
 ## Simulated process
 
@@ -13,7 +13,7 @@ This project models an accounts payable workflow commonly supported by an ERP su
 
 ## How SAP and VBA fit
 
-SAP is the ERP process model represented by the tables and control logic. In a real organization, SAP may be the source of these records. Here, the supplied starter workbook provides sample records without SAP access. Excel VBA automates checks and report generation in the workbook. The separate Python generator creates a small, fictional CSV sample for practice.
+SAP is the ERP process model represented by the tables and control logic. In a real organization, SAP may be the source of these records. The supplied starter workbook provides sample records in SAP-style formats. Excel VBA automates checks and report generation in the workbook. The separate Python generator creates a small, fictional CSV sample for practice.
 
 ## Run the workbook
 
