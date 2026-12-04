@@ -1,0 +1,11 @@
+﻿# Generated Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Excel temporary and lock files
+~$*
+*.tmp
+
+# Keep the provided sample CSVs and project workbooks tracked.
